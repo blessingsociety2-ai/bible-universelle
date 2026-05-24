@@ -1,0 +1,714 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bible Universelle</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#070b1a;
+    color:white;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(to right,#0f172a,#1d4ed8,#312e81);
+    padding:80px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:70px;
+    color:gold;
+}
+
+header p{
+    font-size:25px;
+}
+
+nav{
+    background:#111827;
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero img{
+    width:100%;
+    height:650px;
+    object-fit:cover;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:40px;
+}
+
+.card{
+    background:#111827;
+    margin-top:40px;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(255,255,255,0.08);
+}
+
+.card h2{
+    color:gold;
+    font-size:45px;
+}
+
+.card h3{
+    color:#93c5fd;
+}
+
+.chapter-img{
+    width:100%;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+.search-box{
+    margin-top:30px;
+    text-align:center;
+}
+
+input{
+    width:70%;
+    padding:18px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+}
+
+button{
+    padding:18px 25px;
+    border:none;
+    border-radius:10px;
+    background:gold;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#resultat{
+    margin-top:30px;
+    background:#1f2937;
+    padding:25px;
+    border-radius:20px;
+}
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:50px;
+    margin-top:50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>BIBLE UNIVERSELLE</h1>
+<p>Grand site spirituel avec références bibliques, enseignements, méditations et recherches de versets.</p>
+</header>
+
+<nav>
+<a href="#ancien">Ancien Testament</a>
+<a href="#nouveau">Nouveau Testament</a>
+<a href="#foi">Foi</a>
+<a href="#priere">Prière</a>
+<a href="#amour">Amour</a>
+<a href="#sagesse">Sagesse</a>
+<a href="#references">Références</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+</div>
+
+<div class="container">
+
+<div class="search-box">
+<h2>Recherche de Références Bibliques</h2>
+<input type="text" id="recherche" placeholder="Exemple : Jean 3:16">
+<button onclick="chercherVerset()">Chercher</button>
+<div id="resultat">
+Tape une référence biblique pour afficher un exemple de verset.
+</div>
+</div>
+
+<div class="card" id="ancien">
+<h2>Ancien Testament</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+
+<h3>La Création</h3>
+<p>
+Le livre de la Genèse parle de la création du monde, des étoiles, des océans et de la vie.
+Il montre l’ordre, la beauté et l’harmonie de la création.
+</p>
+
+<p>
+Les récits anciens transmettent des enseignements sur la sagesse, la justice et la foi.
+Les prophètes encouragent souvent les peuples à rechercher la paix et le respect.
+</p>
+
+<h3>Exemples de références</h3>
+<ul>
+<li>Genèse 1</li>
+<li>Psaume 23</li>
+<li>Proverbes 3</li>
+<li>Ésaïe 40</li>
+<li>Jérémie 29</li>
+</ul>
+
+<p>
+Les Psaumes contiennent des chants et des prières.
+Les Proverbes parlent de sagesse.
+Les récits historiques racontent des voyages, des batailles et des moments importants.
+</p>
+</div>
+
+<div class="card" id="nouveau">
+<h2>Nouveau Testament</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+<p>
+Le Nouveau Testament parle d’amour, de pardon, de paix et d’espérance.
+Il contient des enseignements, des paraboles et des lettres spirituelles.
+</p>
+
+<p>
+Les évangiles racontent plusieurs enseignements importants.
+Les lettres parlent de foi, de patience et de courage.
+</p>
+
+<h3>Références importantes</h3>
+<ul>
+<li>Jean 3:16</li>
+<li>Matthieu 5</li>
+<li>Romains 8</li>
+<li>1 Corinthiens 13</li>
+<li>Apocalypse 21</li>
+</ul>
+
+<p>
+Ces textes encouragent les hommes à vivre avec bonté, justice et compassion.
+</p>
+</div>
+
+<div class="card" id="foi">
+<h2>La Foi</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1502082553048-f009c37129b9">
+
+<p>
+La foi aide les personnes à garder l’espérance dans les moments difficiles.
+Elle apporte du courage et pousse plusieurs personnes à continuer leur chemin.
+</p>
+
+<p>
+Les récits spirituels parlent souvent de confiance, de patience et de persévérance.
+</p>
+
+<p>
+La foi peut inspirer les bonnes actions, la générosité et la paix.
+</p>
+
+<p>
+Références sur la foi : Hébreux 11, Marc 11:24, Romains 10:17.
+</p>
+</div>
+
+<div class="card" id="priere">
+<h2>La Prière</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1518562180175-34a163b1a9a6">
+
+<p>
+La prière représente souvent un moment de calme et de réflexion.
+Beaucoup de personnes prient pour demander de la force, remercier ou trouver la paix intérieure.
+</p>
+
+<p>
+Le silence, la méditation et les chants spirituels accompagnent souvent la prière.
+</p>
+
+<p>
+Références sur la prière : Matthieu 6, Philippiens 4:6, Psaume 91.
+</p>
+</div>
+
+<div class="card" id="amour">
+<h2>L’Amour</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2">
+
+<p>
+L’amour pousse les hommes à aider, partager et encourager les autres.
+Les petits gestes de bonté peuvent transformer une journée difficile.
+</p>
+
+<p>
+L’amour apporte parfois la paix et rapproche les personnes.
+</p>
+
+<p>
+Références : 1 Corinthiens 13, Jean 15:12, Romains 12.
+</p>
+</div>
+
+<div class="card" id="sagesse">
+<h2>La Sagesse</h2>
+<img class="chapter-img" src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e">
+
+<p>
+La sagesse aide à réfléchir avant d’agir.
+Elle encourage le respect, le calme et la patience.
+</p>
+
+<p>
+Les anciens transmettaient souvent leur sagesse à travers des histoires et des proverbes.
+</p>
+
+<p>
+Références : Proverbes 1, Jacques 1:5, Ecclésiaste 3.
+</p>
+</div>
+
+<div class="card" id="references">
+<h2>Grande Liste de Références Bibliques</h2>
+
+<h3>Paix</h3>
+<p>Psaume 46 • Jean 14:27 • Philippiens 4:7</p>
+
+<h3>Espérance</h3>
+<p>Romains 15:13 • Jérémie 29:11 • Hébreux 10:23</p>
+
+<h3>Courage</h3>
+<p>Josué 1:9 • Ésaïe 41:10 • Psaume 27</p>
+
+<h3>Protection</h3>
+<p>Psaume 91 • Psaume 121 • Éphésiens 6</p>
+
+<h3>Sagesse</h3>
+<p>Proverbes 3 • Jacques 1:5 • Ecclésiaste 7</p>
+
+<h3>Joie</h3>
+<p>Psaume 100 • Philippiens 4:4 • Jean 16:24</p>
+
+<h3>Amour</h3>
+<p>1 Corinthiens 13 • Jean 13:34 • Romains 12</p>
+</div>
+
+</div>
+
+<footer>
+<h2>BIBLE UNIVERSELLE</h2>
+<p>Grand site spirituel avec enseignements et références bibliques.</p>
+</footer>
+
+<script>
+function chercherVerset(){
+    let recherche = document.getElementById("recherche").value;
+    let resultat = document.getElementById("resultat");
+
+    if(recherche.toLowerCase() === "jean 3:16"){
+        resultat.innerHTML = "Jean 3:16 : Car Dieu a tant aimé le monde...";
+    }
+    else if(recherche.toLowerCase() === "psaume 23"){
+        resultat.innerHTML = "Psaume 23 : Le Seigneur est mon berger...";
+    }
+    else if(recherche.toLowerCase() === "matthieu 5"){
+        resultat.innerHTML = "Matthieu 5 : Heureux les artisans de paix...";
+    }
+    else{
+        resultat.innerHTML = "Référence trouvée : " + recherche + "<br><br>Ajoute encore plus de références dans le JavaScript pour agrandir ton site.";
+    }
+}
+</script>
+
+</body>
+</html>
+```
+
+
+<section class="container">
+
+<div class="card">
+<h2>Chapitre 16 : La Sagesse</h2>
+
+<p>
+La sagesse aide les hommes à réfléchir avant d’agir.
+Une personne sage cherche la paix, écoute les autres et agit avec calme.
+</p>
+
+<p>
+Dans plusieurs textes spirituels, la sagesse est comparée à une lumière qui éclaire le chemin.
+Elle aide à éviter les conflits et encourage les bonnes décisions.
+</p>
+
+<p>
+Les anciens transmettaient souvent leur sagesse à travers des proverbes, des récits et des enseignements.
+Ces paroles servaient à guider les jeunes générations.
+</p>
+
+<p>
+La sagesse enseigne aussi l’importance du respect, de la patience et de la maîtrise de soi.
+</p>
+
+<h3>Références</h3>
+<p>
+Proverbes 1 • Proverbes 3 • Jacques 1:5 • Ecclésiaste 7
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 17 : Les Psaumes</h2>
+
+<p>
+Les Psaumes sont des chants et des prières.
+Ils parlent souvent de paix, d’espérance, de confiance et de protection.
+</p>
+
+<p>
+Plusieurs personnes lisent les Psaumes dans les moments difficiles.
+Ils apportent parfois du réconfort et du courage.
+</p>
+
+<p>
+Les textes poétiques utilisent des images de montagnes, de rivières, de lumière et de refuge.
+</p>
+
+<h3>Références</h3>
+<p>
+Psaume 23 • Psaume 27 • Psaume 46 • Psaume 91 • Psaume 121
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 18 : Les Prophètes</h2>
+
+<p>
+Les prophètes transmettaient des messages d’encouragement, de justice et d’espérance.
+Ils rappelaient souvent l’importance de la paix et du respect.
+</p>
+
+<p>
+Les récits prophétiques parlent de courage et de persévérance.
+</p>
+
+<p>
+Plusieurs textes invitent les peuples à rechercher la sagesse et la bonté.
+</p>
+
+<h3>Références</h3>
+<p>
+Ésaïe 40 • Jérémie 29 • Ézéchiel 37 • Daniel 6
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 19 : Les Paraboles</h2>
+
+<p>
+Les paraboles sont des histoires utilisées pour transmettre des leçons importantes.
+Elles parlent souvent d’amour, de pardon, de patience et de générosité.
+</p>
+
+<p>
+Les récits simples permettent parfois de mieux comprendre des idées profondes.
+</p>
+
+<p>
+Les paraboles utilisent souvent des images de graines, de champs, de lumière et de chemins.
+</p>
+
+<h3>Références</h3>
+<p>
+Matthieu 13 • Luc 15 • Marc 4
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 20 : Les Miracles</h2>
+
+<p>
+Les récits spirituels parlent souvent de guérisons, de paix retrouvée et d’actes extraordinaires.
+Ces histoires inspirent plusieurs personnes et renforcent parfois leur espérance.
+</p>
+
+<p>
+Les miracles symbolisent souvent le changement, la compassion et la restauration.
+</p>
+
+<h3>Références</h3>
+<p>
+Jean 11 • Marc 5 • Matthieu 14 • Luc 8
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 21 : La Justice</h2>
+
+<p>
+La justice encourage le respect, l’honnêteté et la vérité.
+Plusieurs enseignements spirituels rappellent l’importance d’aider les faibles et de protéger les innocents.
+</p>
+
+<p>
+La justice cherche la paix plutôt que la violence.
+</p>
+
+<h3>Références</h3>
+<p>
+Michée 6:8 • Ésaïe 1 • Proverbes 21
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 22 : La Protection</h2>
+
+<p>
+Plusieurs personnes trouvent du réconfort dans les textes parlant de protection et de sécurité.
+Les images de refuge, de lumière et de paix apparaissent souvent dans les écrits spirituels.
+</p>
+
+<p>
+La confiance et le calme intérieur aident parfois à traverser les moments difficiles.
+</p>
+
+<h3>Références</h3>
+<p>
+Psaume 91 • Psaume 121 • Éphésiens 6
+</p>
+</div>
+
+<div class="card">
+<h2>Chapitre 23 : Les Enseignants Spirituels</h2>
+
+<p>
+De nombreux enseignants spirituels ont parlé de paix, d’espérance et de foi.
+Leurs messages encouragent souvent les personnes à rester fortes et à continuer malgré les difficultés.
+</p>
+
+<ul>
+<li>entity["people","Billy Graham","évangéliste américain"]</li>
+<li>entity["people","Martin Luther King Jr.","pasteur américain"]</li>
+<li>entity["people","T. D. Jakes","pasteur américain"]</li>
+<li>entity["people","Joel Osteen","pasteur américain"]</li>
+</ul>
+
+<p>
+Leurs enseignements parlent souvent de courage, de pardon et de persévérance.
+</p>
+</div>
+
+<div class="card">
+<h2>Grande Bibliothèque Biblique</h2>
+
+<p>
+Genèse • Exode • Lévitique • Nombres • Deutéronome • Josué • Juges • Ruth • Samuel • Rois • Chroniques • Esdras • Néhémie • Esther • Job • Psaumes • Proverbes • Ecclésiaste • Cantique • Ésaïe • Jérémie • Lamentations • Ézéchiel • Daniel • Osée • Joël • Amos • Abdias • Jonas • Michée • Nahum • Habacuc • Sophonie • Aggée • Zacharie • Malachie • Matthieu • Marc • Luc • Jean • Actes • Romains • Corinthiens • Galates • Éphésiens • Philippiens • Colossiens • Thessaloniciens • Timothée • Tite • Hébreux • Jacques • Pierre • Jean • Jude • Apocalypse
+</p>
+
+<p>
+Cette immense bibliothèque spirituelle peut contenir des milliers de lignes de textes, des méditations, des références, des histoires, des réflexions et des enseignements.
+</p>
+
+<p>
+Tu peux continuer à copier les blocs pour ajouter encore plus de contenu et transformer ton site en une très grande plateforme spirituelle.
+</p>
+</div>
+
+</section>
+```
+
+# 🌟 VERSION COMPLÈTE AVEC LECTURE DES VERSETS DIRECTEMENT DANS LE SITE
+
+Ajoute ce bloc AVANT :
+
+```html
+</body>
+```
+
+Dans ton fichier `index.html`.
+
+```html
+
+<div class="card" id="lecture-bible">
+<h2>Lecture Directe des Versets</h2>
+
+<p>
+Tape une référence biblique pour lire directement le verset dans le site.
+</p>
+
+<input type="text" id="referenceBible" placeholder="Exemple : Jean 3:16">
+<button onclick="afficherVerset()">Lire le verset</button>
+
+<div id="zoneVerset" style="margin-top:30px;background:#1f2937;padding:30px;border-radius:20px;">
+Le verset apparaîtra ici.
+</div>
+</div>
+
+<div class="card">
+<h2>Grande Bibliothèque de Versets</h2>
+
+<h3>Jean 3:16</h3>
+<p>
+Car Dieu a tant aimé le monde qu’il a donné son Fils unique afin que quiconque croit en lui ne périsse point mais ait la vie éternelle.
+</p>
+
+<h3>Psaume 23:1</h3>
+<p>
+Le Seigneur est mon berger : je ne manquerai de rien.
+</p>
+
+<h3>Philippiens 4:13</h3>
+<p>
+Je puis tout par celui qui me fortifie.
+</p>
+
+<h3>Josué 1:9</h3>
+<p>
+Sois fort et courageux. Ne sois pas effrayé et ne t’épouvante pas.
+</p>
+
+<h3>Ésaïe 41:10</h3>
+<p>
+Ne crains rien, car je suis avec toi.
+</p>
+
+<h3>Romains 8:28</h3>
+<p>
+Toutes choses concourent au bien de ceux qui aiment Dieu.
+</p>
+
+<h3>Psaume 91:1</h3>
+<p>
+Celui qui demeure sous l’abri du Très-Haut repose à l’ombre du Tout-Puissant.
+</p>
+
+<h3>Matthieu 5:9</h3>
+<p>
+Heureux les artisans de paix.
+</p>
+
+<h3>Jean 14:27</h3>
+<p>
+Je vous laisse la paix, je vous donne ma paix.
+</p>
+
+<h3>Proverbes 3:5</h3>
+<p>
+Confie-toi en Dieu de tout ton cœur.
+</p>
+
+<h3>1 Corinthiens 13</h3>
+<p>
+L’amour est patient, l’amour est plein de bonté.
+</p>
+
+<h3>Psaume 121</h3>
+<p>
+Je lève mes yeux vers les montagnes : d’où me viendra le secours ?
+</p>
+
+<h3>Hébreux 11:1</h3>
+<p>
+La foi est une ferme assurance des choses qu’on espère.
+</p>
+
+<h3>Romains 12:12</h3>
+<p>
+Réjouissez-vous dans l’espérance. Soyez patients dans l’affliction.
+</p>
+
+<h3>Jacques 1:5</h3>
+<p>
+Si quelqu’un manque de sagesse, qu’il la demande.
+</p>
+
+</div>
+
+<div class="card">
+<h2>Paroles Inspirantes de Pasteurs et Enseignants</h2>
+
+<h3>entity["people","Billy Graham","évangéliste américain"]</h3>
+<p>
+« Dieu a prouvé son amour sur la croix. »
+</p>
+
+<h3>entity["people","Martin Luther King Jr.","pasteur américain"]</h3>
+<p>
+« L’obscurité ne peut pas chasser l’obscurité ; seule la lumière le peut. »
+</p>
+
+<h3>entity["people","T. D. Jakes","pasteur américain"]</h3>
+<p>
+« Les difficultés préparent souvent les grandes destinées. »
+</p>
+
+<h3>entity["people","Joel Osteen","pasteur américain"]</h3>
+<p>
+« Continue d’avancer avec foi et espérance. »
+</p>
+
+</div>
+
+<script>
+function afficherVerset(){
+
+let ref = document.getElementById("referenceBible").value.toLowerCase();
+let zone = document.getElementById("zoneVerset");
+
+const versets = {
+"jean 3:16":"Car Dieu a tant aimé le monde qu’il a donné son Fils unique afin que quiconque croit en lui ne périsse point mais ait la vie éternelle.",
+
+"psaume 23:1":"Le Seigneur est mon berger : je ne manquerai de rien.",
+
+"philippiens 4:13":"Je puis tout par celui qui me fortifie.",
+
+"josué 1:9":"Sois fort et courageux. Ne sois pas effrayé et ne t’épouvante pas.",
+
+"ésaïe 41:10":"Ne crains rien, car je suis avec toi.",
+
+"romains 8:28":"Toutes choses concourent au bien de ceux qui aiment Dieu.",
+
+"psaume 91:1":"Celui qui demeure sous l’abri du Très-Haut repose à l’ombre du Tout-Puissant.",
+
+"matthieu 5:9":"Heureux les artisans de paix.",
+
+"jean 14:27":"Je vous laisse la paix, je vous donne ma paix.",
+
+"proverbes 3:5":"Confie-toi en Dieu de tout ton cœur.",
+
+"hébreux 11:1":"La foi est une ferme assurance des choses qu’on espère.",
+
+"jacques 1:5":"Si quelqu’un manque de sagesse, qu’il la demande."
+};
+
+if(versets[ref]){
+zone.innerHTML = "<h3>" + ref + "</h3><p>" + versets[ref] + "</p>";
+}
+else{
+zone.innerHTML = "Verset non enregistré dans la bibliothèque. Ajoute-le dans le JavaScript pour agrandir ton site.";
+}
+}
+</script>
+
+```
+
